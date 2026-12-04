@@ -26,6 +26,9 @@ Your unpredictable ambivert here who's basically your average person who still t
 [Midterm LabTask 2](MidtermLabTask2.pdf)
 
 # Midterm LabTask 3
-* [Midterm LabTask 3](MidTermLabTask3%20(1).pdf)
+• [Midterm LabTask 3](MidTermLabTask3%20(1).pdf)
 
+# Midterm LabTask 4
+• [Midterm LabTask 4 Package](Midterm%20LabTask%204%20Package.pdf)
+• [Midterm LabTask 4 Code](Midterm%20LabTask%204%20code.pdf)
 
